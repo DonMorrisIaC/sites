@@ -3,7 +3,7 @@ title: "Echoes of Tartarus"
 date: 2025-01-25
 description: "Book Page for Echoes of Tartarus"
 draft: false
-tags: ["Pre-Order Now"]
+tags: ["Out Now"]
 ---
 Ruby Ward serves as a Hoplite peacekeeper tasked with upholding Sibylla’s order. After a stretch of welcome calm, her squad is caught completely off guard by a harmless protest that ends in an execution and a one-way trip to the fertiliser heap.
 <!--more-->

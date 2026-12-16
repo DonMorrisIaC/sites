@@ -22,7 +22,7 @@ They call themselves the Titans, and as their sabotage grows bolder each day, Ru
     alt="Flotilla Olympia Book Cover"
     nozoom=true
     href="https://www.goodreads.com/book/show/199965503-flotilla-olympia"
-  class="sm:w-1/3 md:w-1/3 lg:w-1/3 xl:w-1/3 2xl:w-1/3 border"
+  class="book-cover border"
     >}}
 
 ***

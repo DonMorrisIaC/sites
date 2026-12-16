@@ -37,6 +37,7 @@ enableEmoji = false
   home = ["HTML", "RSS", "JSON"]
 
 [related]
+  includeNewer = true
   threshold = 0
   toLower = false
 

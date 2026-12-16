@@ -1,9 +1,11 @@
 ---
 title: "Echoes of Tartarus"
-date: 2025-01-25
+date: 2026-02-10
 description: "In an asteroid city ruled by an AI goddess, peacekeeper Ruby Ward is caught between zealots and rebels fighting for freedom."
 draft: false
-tags: ["Out Now"]
+tags: ["Science Fiction", "Mythology", "Mystery"]
+series: ["Flotilla"]
+series_order: 2
 ---
 Ruby Ward serves as a Hoplite peacekeeper tasked with upholding Sibylla’s order. After a stretch of welcome calm, her squad is caught completely off guard by a harmless protest that ends in an execution and a one-way trip to the fertiliser heap.
 <!--more-->

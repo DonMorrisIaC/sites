@@ -26,6 +26,7 @@ enableEmoji = false
 
 [taxonomies]
   tag = "tags"
+  series = "series"
 
 [sitemap]
   changefreq = ''

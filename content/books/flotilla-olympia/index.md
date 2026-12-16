@@ -1,7 +1,7 @@
 ---
 title: "Flotilla Olympia"
 date: 2025-01-25
-description: "Book Page for Flotilla Olympia"
+description: "Stranded in deep space after a deadly malfunction, peacekeeper Ruby Ward must stop a splinter group threatening the Flotilla's fragile peace."
 draft: false
 tags: ["Science Fiction", "Mythology"]
 ---

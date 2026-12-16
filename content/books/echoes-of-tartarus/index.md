@@ -1,7 +1,7 @@
 ---
 title: "Echoes of Tartarus"
 date: 2025-01-25
-description: "Book Page for Echoes of Tartarus"
+description: "In an asteroid city ruled by an AI goddess, peacekeeper Ruby Ward is caught between zealots and rebels fighting for freedom."
 draft: false
 tags: ["Out Now"]
 ---

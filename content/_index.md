@@ -1,12 +1,7 @@
 ---
 title: "Welcome to my page"
-description: "Homepage"
+description: "Science fiction and mythology novels by Don Morris, featuring Flotilla Olympia and Echoes of Tartarus."
 ---
 {{< lead >}}
 There are books here, if that's what you came for. 
 {{< /lead >}}
-
-<!--{{< article link="/books/echoes-of-tartarus/" showSummary=true compactSummary=false >}}
-&nbsp;
-{{< article link="/books/flotilla-olympia/" showSummary=true compactSummary=false >}}
-&nbsp;-->

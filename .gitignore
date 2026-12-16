@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+._*
+
+# Hugo
+.hugo_build.lock
+/public/
+
+# Editor backups
+*.swp
+*.swo
+*~

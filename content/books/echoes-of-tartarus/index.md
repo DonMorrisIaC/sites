@@ -25,6 +25,6 @@ Amazon{{< /button >}}&nbsp;
     alt="Echoes of Tartarus Book Cover"
     nozoom=true
     href="https://www.goodreads.com/book/show/246442880-echoes-of-tartarus"
-  class="sm:w-1/3 md:w-1/3 lg:w-1/3 xl:w-1/3 2xl:w-1/3 border"
+  class="book-cover border"
     >}}
 ***

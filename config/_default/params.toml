@@ -55,7 +55,8 @@ forgejoDefaultServer = "https://v11.next.forgejo.org"
   showScrollToTop = true
 
 [homepage]
-  layout = "background" # valid options: page, profile, hero, card, background, custom
+  # layout = "background" # valid options: page, profile, hero, card, background, custom
+  layout = "landing"
   homepageImage = "space-mystery.svg" # used in: hero, and card
   showRecent = true
   showRecentItems = 2

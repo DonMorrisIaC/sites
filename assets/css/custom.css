@@ -19,3 +19,9 @@ img.book-cover {
   height: 2rem !important;
   display: block;
 }
+
+/* Tighten Blowfish v3 landing hero top & bottom padding */
+article.relative.isolate > section {
+  padding-top: 2rem;    /* down from 80px */
+  padding-bottom: 1.5rem; /* down from 96px */
+}

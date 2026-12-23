@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="dm-logo-arc" x1="8" y1="54" x2="54" y2="10" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6e40c9"/>
+      <stop offset="48%" stop-color="#58a6ff"/>
+      <stop offset="100%" stop-color="#79c0ff"/>
+    </linearGradient>
+    <radialGradient id="dm-logo-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f2bd62" stop-opacity="0.50"/>
+      <stop offset="100%" stop-color="#f2bd62" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Subtle orbital ring matching space-mystery.svg -->
+  <circle cx="32" cy="32" r="23" stroke="#79c0ff" stroke-opacity="0.18" stroke-width="0.9" stroke-dasharray="2.5 5"/>
+  <path d="M 56.27 20.16 A 27 27 0 1 1 43.84 7.73"
+        stroke="url(#dm-logo-arc)" stroke-width="2.6" stroke-linecap="round"/>
+
+  <!-- Anchor star nestled in the orbital ring break -->
+  <circle cx="51.09" cy="12.91" r="6.8" fill="url(#dm-logo-glow)"/>
+  <path d="M 51.09,7.91 L 52.05,11.95 L 56.09,12.91 L 52.05,13.86 L 51.09,17.91 L 50.14,13.86 L 46.09,12.91 L 50.14,11.95 Z" fill="#f0b854"/>
+
+  <!-- Crisp geometric DM monogram (uses currentColor for dark & light modes) -->
+  <g stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 15.5 22.5 L 20.5 22.5 C 26.8 22.5 28.5 26.4 28.5 32 C 28.5 37.6 26.8 41.5 20.5 41.5 L 15.5 41.5 Z"/>
+    <path d="M 34 41.5 L 34 22.5 L 41.25 34.5 L 48.5 22.5 L 48.5 41.5"/>
+  </g>
+</svg>

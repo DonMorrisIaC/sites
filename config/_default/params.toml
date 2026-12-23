@@ -15,6 +15,7 @@ enableCodeCopy = false
 enableStructuredBreadcrumbs = false
 # enableStyledScrollbar = true # disable to use native scrollbar style (defaults to true)
 defaultBackgroundImage = "space-mystery.svg"
+backgroundCanvas = true
 replyByEmail = false
 
 mainSections = ["books"]
@@ -42,7 +43,9 @@ giteaDefaultServer = "https://git.fsfe.org"
 forgejoDefaultServer = "https://v11.next.forgejo.org"
 
 [header]
-  layout = "basic" # valid options: basic, fixed, fixed-fill, fixed-gradient, fixed-fill-blur
+  # layout = "basic" # valid options: basic, fixed, fixed-fill, fixed-gradient, fixed-fill-blur
+  layout = "floating"
+  mobileMenuStyle = "dropdown"
 
 [footer]
   showMenu = true
@@ -106,11 +109,12 @@ forgejoDefaultServer = "https://v11.next.forgejo.org"
   showLikes = false
   showTableOfContents = false
   showCards = true
-  orderByWeight = false
+  orderByWeight = true
   groupByYear = false
   cardView = false
   cardViewScreenWidth = false
   constrainItemsWidth = false
+  featureImageHover = true
 
 [sitemap]
   excludedKinds = ["taxonomy", "term"]

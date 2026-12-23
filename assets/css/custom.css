@@ -11,3 +11,11 @@ img.book-cover {
 #background-image + div + div {
   opacity: 0.25;
 }
+
+/* Keep inline SVG logo slim inside the floating navbar */
+.logo,
+.logo svg {
+  width: 2rem !important;   /* 32px; try 1.75rem (28px) if you want it even slimmer */
+  height: 2rem !important;
+  display: block;
+}

@@ -3,3 +3,11 @@ img.book-cover {
   max-width: 100%;
   height: auto;
 }
+.article-link__summary.line-clamp-3 {
+  -webkit-line-clamp: 5;
+  line-clamp: 5;
+}
+
+#background-image + div + div {
+  opacity: 0.25;
+}

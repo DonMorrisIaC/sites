@@ -3,9 +3,10 @@ title: "Flotilla Olympia"
 date: 2023-07-29
 description: "Stranded in deep space after a deadly malfunction, peacekeeper Ruby Ward must stop a splinter group threatening the Flotilla's fragile peace."
 draft: false
-tags: ["Science Fiction", "Mythology"]
+tags: ["Science Fiction", "Mythology", "Coming of Age", "Book 1"]
 series: ["Flotilla"]
 series_order: 1
+weight: 1
 ---
 With the help of a pioneering AI, thousands of starry-eyed pilgrims blast themselves out of the solar system in search of a new home. But things go disastrously wrong on the starship Olympia when a deadly malfunction forces the settlers to decelerate in the vast reaches of outer space with nothing but what the gods and innovation can provide. 
 <!--more-->

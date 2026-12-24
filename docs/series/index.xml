@@ -2,19 +2,19 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Series on Don Morris Books</title>
-    <link>http://localhost:1313/series/</link>
+    <link>https://www.dmorris.uk/series/</link>
     <description>Recent content in Series on Don Morris Books</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>© 2026 Don Morris</copyright>
-    <lastBuildDate>Tue, 10 Feb 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/series/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 10 Feb 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://www.dmorris.uk/series/index.xml" rel="self" type="application/rss+xml" />
     
     <item>
       <title>Flotilla</title>
-      <link>http://localhost:1313/series/flotilla/</link>
+      <link>https://www.dmorris.uk/series/flotilla/</link>
       <pubDate>Tue, 10 Feb 2026 00:00:00 +0000</pubDate>
       
-      <guid>http://localhost:1313/series/flotilla/</guid>
+      <guid>https://www.dmorris.uk/series/flotilla/</guid>
       <description></description>
       
     </item>
